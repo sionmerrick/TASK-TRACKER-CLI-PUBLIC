@@ -1,7 +1,7 @@
 # HOW TO RUN TASK TARCKER CLI CODE & CHECK
 
 ## GitHub Link for this project Repository
-    https://github.com/sionmerrick/TASK-TRACKER-CLI-PUBLIC.git
+    https://github.com/sionmerrick/TASK-TRACKER-CLI-PUBLIC
 
 ## FILE IDENTIFICATION
     tt_cli.py: this is the code file (written in python)
